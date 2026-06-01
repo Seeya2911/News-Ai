@@ -27,5 +27,14 @@ Thumbs.db
 # Generated outputs (keep JSON artifacts in single_pipeline/output)
 single_pipeline/output/*.tmp
 
-# Local environment (do not commit real secrets)
+# Secrets and local configurations
 .env
+.env.local
+.env.development
+.env.production
+*.session
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+logs/
